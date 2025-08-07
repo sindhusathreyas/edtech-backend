@@ -49,3 +49,12 @@ It powers the frontend hosted on Vercel and handles course management, enrollmen
 git clone https://github.com/sindhusathreyas/edtech-backend.git
 cd https://github.com/sindhusathreyas/edtech-backend.git
 npm install
+npx prisma migrate dev --name init
+npx prisma studio
+# Sample .env
+DATABASE_URL=postgresql://neondb_owner:yourpassword@yourhost.neon.tech/yourdbname?sslmode=require
+Replace the values with your actual NeonDB or PostgreSQL connection string.
+
+This is used by Prisma to connect your backend to the database.
+Start the Server
+node index.js
